@@ -1,6 +1,6 @@
 ---
 name: "recherche-biblio-article"
-description: "Recherche bibliographique (alphaXiv + vérification DBLP), évaluation de la pertinence d'une problématique et rédaction d'un article scientifique sourcé en LaTeX/BibTeX."
+description: "Recherche bibliographique (alphaXiv + vérification DBLP), évaluation de la pertinence d'une problématique et rédaction d'un article scientifique sourcé en LaTeX/BibTeX. À utiliser pour un état de l'art, une revue de littérature, un article à partir d'une problématique, savoir si un sujet est encore ouvert, ou sourcer des références (arXiv, DBLP, BibTeX)."
 ---
 
 # Recherche bibliographique & rédaction d'article scientifique
@@ -53,6 +53,8 @@ Si la problématique est trop vague pour être évaluée (« l'IA en médecine �
 ## Phase 2 — Découverte (alphaXiv)
 
 Charger les outils alphaXiv avec ToolSearch si nécessaire (`select:mcp__alphaXiv__discover_papers,mcp__alphaXiv__answer_pdf_queries,mcp__alphaXiv__get_paper_content,mcp__alphaXiv__read_files_from_github_repository`).
+
+**Si le connecteur alphaXiv n'est pas disponible** : le signaler en une ligne (il s'ajoute depuis les connecteurs de Claude) et continuer avec WebSearch/WebFetch — recherches restreintes à `arxiv.org`, `openreview.net`, `aclanthology.org`, pages d'abstract arXiv et PDFs ouverts. La méthode reste la même ; seule la lecture des PDFs est moins confortable, donc relever les claims avec encore plus de soin.
 
 1. **Balayage large** — `discover_papers` est limité à 2 appels par message : couvrir toutes les facettes dans un appel large plutôt que plusieurs étroits. Faire typiquement :
    - un appel `prioritize: "historical"` pour les travaux fondateurs ;
