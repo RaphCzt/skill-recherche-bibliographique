@@ -1,0 +1,14 @@
+{
+  "name": "raphczt-skills",
+  "description": "Skills Claude Code de RaphCzt",
+  "owner": {
+    "name": "RaphCzt"
+  },
+  "plugins": [
+    {
+      "name": "recherche-biblio-article",
+      "source": "./Recherche biblio article-v2",
+      "description": "Recherche bibliographique (alphaXiv + vérification DBLP), évaluation d'une problématique et rédaction d'un article scientifique sourcé en LaTeX/BibTeX."
+    }
+  ]
+}
